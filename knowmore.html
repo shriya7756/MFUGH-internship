@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fabrix Inside - Event Details</title>
+  <style>
+    :root {
+      --background-main: #f8f8f8;
+      --background-card: #ffffff;
+      --text-color: #333333;
+      --accent1: #0e9bd2;
+      --accent2: #0675ad;
+      --glass: rgba(255, 255, 255, 0.8);
+      --glass-border: #e0e0e0;
+      --muted: #666666;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--background-main);
+      color: var(--text-color);
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    .navbar {
+      background-color: var(--background-card);
+      padding: 1rem 2rem;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .navbar a {
+      color: var(--accent1);
+      text-decoration: none;
+      padding: 0.5rem 1rem;
+      font-weight: 600;
+    }
+    .navbar a:hover {
+      color: var(--accent2);
+    }
+    .countdown-container {
+      text-align: center;
+      padding: 2rem 1rem;
+      background-color: #f0f0f0;
+    }
+    .countdown-text {
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    #countdown-timer {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--accent1);
+      margin-left: 0.5rem;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    .card {
+      background-color: var(--background-card);
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+    .section-title {
+      color: var(--accent1);
+      border-bottom: 2px solid var(--accent2);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+    .speakers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.5rem;
+    }
+    .speaker-card {
+      text-align: center;
+    }
+    .speaker-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 1rem;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: #e9e9e9;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">
+      <a href="#" style="font-size: 1.5rem; font-weight: bold;">Fabrix Inside</a>
+    </div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#speakers">Speakers</a>
+      <a href="#sponsors">Sponsors</a>
+      <a href="#organizers">Organizers</a>
+    </div>
+  </nav>
+
+  <div class="countdown-container" style="margin-left: 1rem; margin-right: 1rem;">
+    <span class="countdown-text">The event starts in...</span>
+    <span id="countdown-timer">Loading...</span>
+  </div>
+
+  <div class="container">
+    <section id="about" class="card">
+      <h2 class="section-title">About the Event</h2>
+      <p>
+        Microsoft Fabric for Developers: From Data to Insights is a developer-centric event designed to showcase how Microsoft Fabric empowers you to work with data seamlessly across ingestion, transformation, storage, and analytics. Across three deep-dive sessions led by industry experts, you’ll explore Fabric’s unified platform, learn to automate data pipelines, and discover how to create stunning analytics dashboards powered by modern data architectures. Whether you’re into backend engineering, data science, or full-stack development, this event will give you hands-on knowledge and real-world examples to supercharge your data projects.
+      </p>
+    </section>
+
+    <section id="speakers" class="card">
+      <h2 class="section-title">Speakers</h2>
+      <div class="speakers-grid">
+        <article class="speaker-card">
+          <img src="https://storage.googleapis.com/reskilll/17528137715573L6MOjl.jpg" alt="Satya Addala photo">
+          <h3>Satya Addala</h3>
+          <div class="speaker-meta">Senior Consultant, Microsoft</div>
+        </article>
+        <article class="speaker-card">
+          <img src="https://storage.googleapis.com/reskilll/1696360839312 (2)5VSyHpK.jpg" alt="Purushotham Chanda photo">
+          <h3>Purushotham Chanda (PC)</h3>
+          <div class="speaker-meta">Sr Staff Data Architect, WBD</div>
+        </article>
+        <article class="speaker-card">
+          <img src="https://storage.googleapis.com/reskilll/WhatsApp Image 2025-08-06 at 163AitGLi.25" alt="Manish K photo">
+          <h3>Manish K.</h3>
+          <div class="speaker-meta">Lead Data Engineer, Chubb</div>
+        </article>
+        <article class="speaker-card">
+          <img src="https://storage.googleapis.com/reskilll/HARISH REDDY DUGGEMPUDIPWxyvQc.jpeg" alt="Harish Reddy photo">
+          <h3>Harish Reddy Duggempudi</h3>
+          <div class="speaker-meta">Founder, Student Nexus</div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sponsors" class="card">
+      <h2 class="section-title">Sponsors</h2>
+      <p>Content for sponsors goes here.</p>
+    </section>
+
+    <section id="organizers" class="card">
+      <h2 class="section-title">Organizers</h2>
+      <p>Content for organizers goes here.</p>
+    </section>
+  </div>
+
+  <section class="accessibility-view card">
+    <h2 class="section-title">Accessibility View</h2>
+    <p>Welcome to Fabrix Inside</p>
+    <p>Microsoft Fabric Event!</p>
+    <p>Welcome to Fabrix Inside at Microsoft Campus, Hyderabad. We’re excited to have you join us for a day full of learning, networking, and innovation in the Microsoft Fabric ecosystem!</p>
+  </section>
+
+  <section class="event-agenda card">
+    <h2 class="section-title">Event Agenda</h2>
+    <img src="images/agenda.png" alt="Event Agenda" style="max-width: 100%; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);" />
+  </section>
+
+  <section class="community card">
+    <h2 class="section-title">Join the Community</h2>
+    <p>Join the MFUG Hyderabad WhatsApp Group for the latest on events, sessions & resources!</p>
+    <p><strong>➡️ MICROSOFT FABRIC USER GROUP - HYDERABAD</strong></p>
+  </section>
+
+  <section class="social-media card">
+    <h2 class="section-title">Follow Us on Social Media</h2>
+    <div>
+      <strong>MFUG Hyderabad</strong><br/>
+      📸 Instagram: <a href="https://instagram.com/msftfabricughyd" target="_blank" rel="noopener noreferrer">@msftfabricughyd</a><br/>
+      💼 LinkedIn: <a href="https://www.linkedin.com/company/microsoft-fabric-user-group-hyderabad/" target="_blank" rel="noopener noreferrer">Microsoft Fabric User Group Hyderabad</a>
+    </div>
+    <div style="margin-top: 1rem;">
+      <strong>Student Nexus</strong><br/>
+      📸 Instagram: <a href="https://instagram.com/student.nexus" target="_blank" rel="noopener noreferrer">@student.nexus</a><br/>
+      💼 LinkedIn: <a href="https://www.linkedin.com/company/student-nexus/" target="_blank" rel="noopener noreferrer">Student Nexus</a>
+    </div>
+  </section>
+
+  <section class="sponsors card">
+    <h2 class="section-title">Sponsors & Partners</h2>
+    <div>
+      <strong>Knowledge Partner</strong><br/>
+      <img src="images/Sponsers/brain-o-vision logo.jpg" alt="Knowledge Partner logo" style="max-width: 150px; border-radius: 8px;"/>
+    </div>
+    <div>
+      <strong>Tech Community partner</strong><br/>
+      <img src="images/Sponsers/sdc-Couqu3pt.png" alt="Tech Community Partner logo" style="max-width: 150px; border-radius: 8px;"/>
+    </div>
+    <div>
+      <strong>Media Partner</strong><br/>
+      <img src="images/Sponsers/inshoot.jpg" alt="Media Partner logo" style="max-width: 150px; border-radius: 8px;"/>
+    </div>
+  </section>
+
+  <section class="organizers card">
+    <h2 class="section-title">Organized by</h2>
+    <div>
+      <img src="images/team/mfugh-logo.png" alt="Microsoft Fabric User Group Hyderabad" style="max-width: 150px; border-radius: 8px;"/>
+      <p>Microsoft Fabric User Group Hyderabad</p>
+    </div>
+    <div>
+      <img src="images/team/Student Nexus Logo.png" alt="Student Nexus" style="max-width: 150px; border-radius: 8px;"/>
+      <p>Student Nexus</p>
+    </div>
+  </section>
+
+  <section class="sharing card">
+    <h2 class="section-title">Snap, Share & Tag Us!</h2>
+    <p>Share your favourite moments from Fabrix Inside and tag us:</p>
+    <p>#MFUGH | #MFUGHYD | #MicrosoftFabric | #StudentNexus | #PowerBI | #DataCommunity</p>
+    <p>Made with Microsoft Sway</p>
+    <p>Create and share interactive reports, presentations, personal stories, and more.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Fabrix Inside. All rights reserved.</p>
+  </footer>
+
+  <script>
+    (function(){
+      const el = document.getElementById('countdown-timer');
+      const eventDate = new Date("2025-08-23T08:30:00");
+
+      function updateCountdown(){
+        const now = new Date();
+        const diff = eventDate - now;
+
+        if(diff <= 0){
+          // Show zero countdown instead of "The event has started!"
+          el.textContent = "0d 0h 0m 0s";
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+        el.textContent = `${days}d ${hours}h ${mins}m ${secs}s`;
+      }
+
+      const interval = setInterval(updateCountdown, 1000);
+      updateCountdown();
+    })();
+  </script>
+
+</body>
+</html>
